@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <title>WW1 Interactive Map</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+      <div id="slider-bar">
+        <button id="overview-button" class="hero-button" type="button">The Great War</button>
+        <div id="timeline-track">
+            <input type="range" id="timeline-slider" min="0" max="0" value="0">
+        </div>
+        <div id="slider-label">1914</div>
+    </div>
+    <div id="container">
+        <div id="map"></div>
+        <div id="panel">
+            <div id="panel-content">
+                <h2 id="event-title">Select a date</h2>
+                <h3 id="event-subtitle"></h3>
+                <p id="event-date"></p>
+                <p id="event-description">Move the slider to read about events.</p>
+            </div>
+            <div id="panel-menu-bar">
+                <div id="map-menu-wrapper">
+                    <button id="map-menu-button" class="panel-action-button" type="button" aria-expanded="false">
+                        <span class="burger-icon" aria-hidden="true">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </span>
+                        <span id="map-menu-text">Map Menu</span>
+                    </button>
+                    <div id="map-menu-popup" hidden>
+                        <button type="button" class="map-menu-option" data-action="reset-view">Reset View</button>
+                        <button type="button" class="map-menu-option" data-action="zoom-in">Zoom In</button>
+                        <button type="button" class="map-menu-option" data-action="zoom-out">Zoom Out</button>
+                    </div>
+                </div>
+                <label id="language-switch" aria-label="Language switch">
+                    <span class="language-side">EN</span>
+                    <input id="language-toggle" type="checkbox">
+                    <span id="language-switch-slider">
+                        <span class="language-knob"></span>
+                    </span>
+                    <span class="language-side">RO</span>
+                </label>
+                <button id="contact-button" class="panel-action-button" type="button">Contact</button>
+            </div>
+        </div>
+    </div>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

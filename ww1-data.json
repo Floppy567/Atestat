@@ -1,0 +1,595 @@
+{
+  "timeline": {
+    "start": "1914-06-28",
+    "end": "1918-11-11"
+  },
+  "languages": {
+    "en": {
+      "label": "English",
+      "ui": {
+        "selectDate": "Select a date",
+        "moveSlider": "Move the slider to read about events.",
+        "alliance": "Alliance",
+        "currentStatus": "Current status",
+        "neutral": "Neutral",
+        "language": "Language",
+        "countryFallback": "No custom country outlook has been added yet for this state. Its current wartime status is shown above and can still be driven from the alliance timeline data.",
+        "dataErrorTitle": "Data failed to load",
+        "dataErrorDescription": "Check console for details.",
+        "contactTitle": "Project Information",
+        "contactSubtitle": "About this project"
+      }
+    },
+    "ro": {
+      "label": "Română",
+      "ui": {
+        "selectDate": "Selectează o dată",
+        "moveSlider": "Mută glisorul pentru a citi despre evenimente.",
+        "alliance": "Alianță",
+        "currentStatus": "Statut curent",
+        "neutral": "Neutru",
+        "language": "Limbă",
+        "countryFallback": "Nu există încă o descriere personalizată pentru acest stat. Statutul său din război este afișat mai sus și rămâne controlat de datele despre alianțe.",
+        "dataErrorTitle": "Datele nu s-au încărcat",
+        "dataErrorDescription": "Verifică consola pentru detalii.",
+        "label": "Română",
+        "contactTitle": "Informații proiect",
+        "contactSubtitle": "Despre acest proiect"
+      }
+    }
+  },
+  "alliances": {
+    "entente": {
+      "name": {
+        "en": "Entente Powers",
+        "ro": "Puterile Antantei"
+      },
+      "color": "#0033A0",
+      "memberships": [
+        {
+          "country": "France",
+          "from": "1914-08-03"
+        },
+        {
+          "country": "United Kingdom of Great Britain and Ireland",
+          "from": "1914-08-04"
+        },
+        {
+          "country": "Russian Empire",
+          "from": "1914-08-01",
+          "until": "1918-03-03"
+        },
+        {
+          "country": "Belgium",
+          "from": "1914-08-04"
+        },
+        {
+          "country": "Serbia",
+          "from": "1914-07-28"
+        },
+        {
+          "country": "Montenegro",
+          "from": "1914-08-08"
+        },
+        {
+          "country": "Empire of Japan",
+          "from": "1914-08-23"
+        },
+        {
+          "country": "Kingfom of Italy",
+          "from": "1915-05-23"
+        },
+        {
+          "country": "Portugal",
+          "from": "1916-03-09"
+        },
+        {
+          "country": "Romania",
+          "from": "1916-08-27"
+        },
+        {
+          "country": "United States",
+          "from": "1917-04-06"
+        },
+        {
+          "country": "Greece",
+          "from": "1917-06-29"
+        }
+      ]
+    },
+    "central": {
+      "name": {
+        "en": "Central Powers",
+        "ro": "Puterile Centrale"
+      },
+      "color": "#CC0000",
+      "memberships": [
+        {
+          "country": "German Empire",
+          "from": "1914-08-01",
+          "until": "1918-11-11"
+        },
+        {
+          "country": "Austro-Hungarian Empire",
+          "from": "1914-07-28",
+          "until": "1918-11-03"
+        },
+        {
+          "country": "Ottoman Empire",
+          "from": "1914-10-29",
+          "until": "1918-10-30"
+        },
+        {
+          "country": "Bulgaria",
+          "from": "1915-10-01",
+          "until": "1918-09-29"
+        }
+      ]
+    }
+  },
+  "countries": {
+    "France": {
+      "outlook": {
+        "en": "France entered the war as one of the principal Entente powers and carried much of the fighting on the Western Front. Large parts of northern France became battlefields, and the country endured enormous military losses, material destruction, and a prolonged war of attrition that shaped its entire wartime outlook.",
+        "ro": "Franța a intrat în război ca una dintre principalele puteri ale Antantei și a susținut o mare parte din luptele de pe Frontul de Vest. Părți importante din nordul Franței au devenit câmpuri de bătălie, iar țara a suportat pierderi umane uriașe, distrugeri materiale și un lung război de uzură care i-a marcat întreaga perspectivă asupra conflictului."
+      },
+      "name": {
+        "en": "France",
+        "ro": "Franța"
+      },
+      "label": {
+        "en": "France",
+        "ro": "Franța"
+      }
+    },
+    "United Kingdom of Great Britain and Ireland": {
+      "outlook": {
+        "en": "The United Kingdom entered the war after the invasion of Belgium and brought naval supremacy, imperial resources, and later mass armies to the Entente effort. Its wartime outlook combined blockade warfare, global commitments, and the gradual transformation of British society into a fully mobilized war state.",
+        "ro": "Regatul Unit a intrat în război după invadarea Belgiei și a adus superioritate navală, resurse imperiale și, mai târziu, armate de masă în sprijinul Antantei. Perspectiva sa de război a combinat blocada navală, angajamente globale și transformarea treptată a societății britanice într-un stat mobilizat total."
+      },
+      "name": {
+        "en": "United Kingdom of Great Britain and Ireland",
+        "ro": "Regatul Unit al Marii Britanii și Irlandei"
+      },
+      "label": {
+        "en": "United Kingdom",
+        "ro": "Regatul Unit"
+      }
+    },
+    "German Empire": {
+      "outlook": {
+        "en": "Germany fought as the leading Central Power and pursued a strategy of rapid victory that gave way to a long two-front war. Its outlook during the war was shaped by military pressure in both east and west, economic strain under blockade, and increasing domestic unrest by the final year of the conflict.",
+        "ro": "Germania a luptat ca principala Putere Centrală și a urmărit inițial o strategie a victoriei rapide, transformată apoi într-un lung război pe două fronturi. Perspectiva sa în timpul războiului a fost marcată de presiunea militară din est și vest, de dificultăți economice cauzate de blocadă și de creșterea tensiunilor interne în ultimul an al conflictului."
+      },
+      "name": {
+        "en": "German Empire",
+        "ro": "Imperiul German"
+      },
+      "label": {
+        "en": "Germany",
+        "ro": "Germania"
+      }
+    },
+    "Austro-Hungarian Empire": {
+      "outlook": {
+        "en": "Austria-Hungary entered the conflict determined to punish Serbia, but the war quickly exposed the empire's military and political fragility. Its wartime outlook was increasingly defined by dependence on Germany, strain among its many nationalities, and steady exhaustion on several fronts.",
+        "ro": "Austro-Ungaria a intrat în conflict hotărâtă să pedepsească Serbia, dar războiul a scos rapid la iveală fragilitatea militară și politică a imperiului. Perspectiva sa de război a fost definită tot mai mult de dependența față de Germania, de tensiunile dintre naționalitățile componente și de epuizarea progresivă pe mai multe fronturi."
+      },
+      "name": {
+        "en": "Austro-Hungarian Empire",
+        "ro": "Imperiul Austro-Ungar"
+      },
+      "label": {
+        "en": "Austria-Hungary",
+        "ro": "Austro-Ungaria"
+      }
+    },
+    "Russian Empire": {
+      "outlook": {
+        "en": "Russia began the war as a major Entente power with vast manpower but uneven industrial and logistical capacity. Defeats, shortages, and political upheaval steadily undermined the war effort, and the empire's wartime outlook shifted from patriotic mobilization to collapse and withdrawal by 1918.",
+        "ro": "Imperiul Rus a început războiul ca o mare putere a Antantei, cu resurse umane vaste, dar cu o capacitate industrială și logistică inegală. Înfrângerile, lipsurile și tulburările politice au subminat constant efortul de război, iar perspectiva sa a trecut de la mobilizare patriotică la prăbușire și retragere până în 1918."
+      },
+      "name": {
+        "en": "Russian Empire",
+        "ro": "Imperiul Rus"
+      },
+      "label": {
+        "en": "Russian Empire",
+        "ro": "Imperiul Rus"
+      }
+    },
+    "Ottoman Empire": {
+      "outlook": {
+        "en": "The Ottoman Empire entered the war later and opened major fronts in the Caucasus, the Middle East, and the Dardanelles. Its wartime outlook was dominated by defensive survival, German partnership, severe internal strain, and the growing threat of territorial dismemberment.",
+        "ro": "Imperiul Otoman a intrat mai târziu în război și a deschis fronturi importante în Caucaz, Orientul Mijlociu și la Dardanele. Perspectiva sa în război a fost dominată de lupta pentru supraviețuire, parteneriatul cu Germania, tensiuni interne severe și amenințarea tot mai mare a dezmembrării teritoriale."
+      },
+      "name": {
+        "en": "Ottoman Empire",
+        "ro": "Imperiul Otoman"
+      },
+      "label": {
+        "en": "Ottoman Empire",
+        "ro": "Imperiul Otoman"
+      }
+    },
+    "Kingfom of Italy": {
+      "outlook": {
+        "en": "Italy remained outside the war at first, then joined the Entente in 1915 in pursuit of territorial gains and national unification. Its wartime outlook centered on brutal mountain warfare against Austria-Hungary, political division at home, and the hope of postwar expansion.",
+        "ro": "Italia a rămas inițial în afara războiului, apoi s-a alăturat Antantei în 1915 urmărind câștiguri teritoriale și completarea unificării naționale. Perspectiva sa de război s-a concentrat pe luptele dure de munte împotriva Austro-Ungariei, pe diviziunile politice interne și pe speranța extinderii după război."
+      },
+      "name": {
+        "en": "Kingdom of Italy",
+        "ro": "Regatul Italiei"
+      },
+      "label": {
+        "en": "Italy",
+        "ro": "Italia"
+      }
+    },
+    "United States": {
+      "outlook": {
+        "en": "The United States entered the war late but brought financial strength, industrial output, and fresh troops that helped shift the balance toward the Entente. Its wartime outlook combined interventionist resolve abroad with a rapid mobilization effort at home.",
+        "ro": "Statele Unite au intrat târziu în război, dar au adus forță financiară, producție industrială și trupe proaspete care au înclinat balanța în favoarea Antantei. Perspectiva lor în război a combinat hotărârea intervenționistă în exterior cu un efort rapid de mobilizare internă."
+      },
+      "name": {
+        "en": "United States",
+        "ro": "Statele Unite"
+      },
+      "label": {
+        "en": "United States",
+        "ro": "Statele Unite"
+      }
+    },
+    "Romania": {
+      "outlook": {
+        "en": "Romania joined the Entente in 1916 hoping to unite Romanian-populated territories, especially Transylvania. Its wartime outlook mixed national ambition with acute military danger, as early offensives were followed by occupation, retreat, and eventual re-entry into the final collapse of the Central Powers.",
+        "ro": "România a intrat de partea Antantei în 1916 sperând să unească teritoriile locuite de români, în special Transilvania. Perspectiva sa în război a combinat aspirația națională cu un pericol militar acut, deoarece ofensiva inițială a fost urmată de ocupație, retragere și revenire în ultimele faze ale prăbușirii Puterilor Centrale."
+      },
+      "name": {
+        "en": "Romania",
+        "ro": "România"
+      },
+      "label": {
+        "en": "Romania",
+        "ro": "România"
+      }
+    },
+    "Serbia": {
+      "outlook": {
+        "en": "Serbia stood at the center of the war's outbreak and suffered some of the earliest and heaviest blows of the conflict. Its wartime outlook was defined by determined resistance, devastating occupation and retreat, and the continuing goal of South Slav unification.",
+        "ro": "Serbia s-a aflat în centrul izbucnirii războiului și a suferit unele dintre cele mai timpurii și mai grele lovituri ale conflictului. Perspectiva sa în război a fost definită de rezistența hotărâtă, de ocupație și retragere devastatoare și de obiectivul continuu al unirii slavilor sudici."
+      },
+      "name": {
+        "en": "Serbia",
+        "ro": "Serbia"
+      },
+      "label": {
+        "en": "Serbia",
+        "ro": "Serbia"
+      }
+    },
+    "Belgium": {
+      "outlook": {
+        "en": "Belgium was invaded at the very start of the war despite its neutrality, and much of the country was occupied for years. Its wartime outlook was shaped by resistance, hardship under occupation, and symbolic importance in Entente propaganda and diplomacy.",
+        "ro": "Belgia a fost invadată chiar la începutul războiului, în ciuda neutralității sale, iar mare parte din țară a rămas ocupată ani întregi. Perspectiva sa de război a fost marcată de rezistență, de greutățile ocupației și de importanța simbolică în propaganda și diplomația Antantei."
+      },
+      "name": {
+        "en": "Belgium",
+        "ro": "Belgia"
+      },
+      "label": {
+        "en": "Belgium",
+        "ro": "Belgia"
+      }
+    },
+    "Bulgaria": {
+      "outlook": {
+        "en": "Bulgaria joined the Central Powers hoping to revise the Balkan settlement and recover territories lost after the Balkan Wars. Its wartime outlook centered on regional revisionism, difficult campaigns in the Balkans, and eventual exhaustion that led to one of the first Central Power collapses.",
+        "ro": "Bulgaria a intrat de partea Puterilor Centrale sperând să revizuiască ordinea balcanică și să recupereze teritoriile pierdute după Războaiele Balcanice. Perspectiva sa în război s-a concentrat pe revizionism regional, campanii dificile în Balcani și epuizarea care a dus la una dintre primele prăbușiri ale Puterilor Centrale."
+      },
+      "name": {
+        "en": "Bulgaria",
+        "ro": "Bulgaria"
+      },
+      "label": {
+        "en": "Bulgaria",
+        "ro": "Bulgaria"
+      }
+    },
+    "Empire of Japan": {
+      "outlook": {
+        "en": "Japan participated on the Entente side mainly to expand its influence in East Asia and the Pacific rather than to fight in Europe. Its wartime outlook was opportunistic and imperial, focused on seizing German possessions and strengthening its regional standing.",
+        "ro": "Japonia a participat de partea Antantei mai ales pentru a-și extinde influența în Asia de Est și Pacific, nu pentru a lupta în Europa. Perspectiva sa în război a fost oportunistă și imperială, concentrată pe preluarea posesiunilor germane și consolidarea poziției sale regionale."
+      },
+      "name": {
+        "en": "Empire of Japan",
+        "ro": "Imperiul Japoniei"
+      },
+      "label": {
+        "en": "Japan",
+        "ro": "Japonia"
+      }
+    },
+    "Portugal": {
+      "outlook": {
+        "en": "Portugal entered the war on the Entente side in part because of its alliance with Britain and concerns for its overseas empire. Its wartime outlook reflected both diplomatic obligation and the need to defend imperial interests with limited national resources.",
+        "ro": "Portugalia a intrat în război de partea Antantei, în parte datorită alianței cu Marea Britanie și grijii pentru imperiul său de peste mări. Perspectiva sa a reflectat atât obligația diplomatică, cât și nevoia de a-și apăra interesele imperiale cu resurse naționale limitate."
+      },
+      "name": {
+        "en": "Portugal",
+        "ro": "Portugalia"
+      },
+      "label": {
+        "en": "Portugal",
+        "ro": "Portugalia"
+      }
+    },
+    "Greece": {
+      "outlook": {
+        "en": "Greece joined the Entente after a bitter internal division over whether to remain neutral or support the Allies. Its wartime outlook was shaped by political conflict at home and by hopes of territorial gains in the eastern Mediterranean after victory.",
+        "ro": "Grecia a intrat de partea Antantei după o divizare internă profundă privind neutralitatea sau sprijinul pentru Aliați. Perspectiva sa în război a fost modelată de conflictul politic intern și de speranța unor câștiguri teritoriale în estul Mediteranei după victorie."
+      },
+      "name": {
+        "en": "Greece",
+        "ro": "Grecia"
+      },
+      "label": {
+        "en": "Greece",
+        "ro": "Grecia"
+      }
+    }
+  },
+  "events": [
+    {
+      "date": "1914-06-28",
+      "title": {
+        "en": "Assassination of Archduke Franz Ferdinand",
+        "ro": "Asasinarea arhiducelui Franz Ferdinand"
+      },
+      "description": {
+        "en": "Archduke Franz Ferdinand, heir to the Austro-Hungarian throne, is assassinated in Sarajevo by Gavrilo Princip, a Bosnian Serb nationalist. This event triggers the July Crisis, escalating tensions between European powers and leading to the outbreak of World War I.",
+        "ro": "Arhiducele Franz Ferdinand, moștenitorul tronului austro-ungar, este asasinat la Sarajevo de Gavrilo Princip, un naționalist sârb bosniac. Evenimentul declanșează Criza din Iulie, amplificând tensiunile dintre marile puteri europene și ducând la izbucnirea Primului Război Mondial."
+      }
+    },
+    {
+      "date": "1914-07-28",
+      "title": {
+        "en": "Austria-Hungary Declares War on Serbia",
+        "ro": "Austro-Ungaria declară război Serbiei"
+      },
+      "description": {
+        "en": "Following the assassination, Austria-Hungary issues an ultimatum to Serbia, which is partially rejected. Austria-Hungary declares war on Serbia on July 28, marking the beginning of hostilities. This act activates a series of alliances, pulling major European powers into the conflict.",
+        "ro": "După asasinat, Austro-Ungaria adresează Serbiei un ultimatum, respins parțial. Pe 28 iulie, Austro-Ungaria declară război Serbiei, marcând începutul ostilităților. Acest act activează sistemul de alianțe și atrage marile puteri europene în conflict."
+      }
+    },
+    {
+      "date": "1914-08-01",
+      "title": {
+        "en": "Germany Declares War on Russia",
+        "ro": "Germania declară război Rusiei"
+      },
+      "description": {
+        "en": "In response to Russia's mobilization in support of Serbia, Germany declares war on Russia. This move activates the Schlieffen Plan, Germany's strategy to quickly defeat France before turning east to face Russia, setting the stage for a two-front war.",
+        "ro": "Ca răspuns la mobilizarea Rusiei în sprijinul Serbiei, Germania declară război Rusiei. Decizia activează Planul Schlieffen, strategia germană de a înfrânge rapid Franța înainte de a se întoarce spre est împotriva Rusiei, pregătind un război pe două fronturi."
+      }
+    },
+    {
+      "date": "1914-08-03",
+      "title": {
+        "en": "Germany Declares War on France",
+        "ro": "Germania declară război Franței"
+      },
+      "description": {
+        "en": "Germany declares war on France, accusing France of violating Belgian neutrality during the invasion. This leads to the rapid German advance through Belgium and northern France, but also brings Britain into the war due to the violation of the Treaty of London guaranteeing Belgian neutrality.",
+        "ro": "Germania declară război Franței, acuzând-o de încălcarea neutralității Belgiei în timpul invaziei. Urmează înaintarea rapidă germană prin Belgia și nordul Franței, dar și intrarea Marii Britanii în război din cauza încălcării Tratatului de la Londra care garanta neutralitatea Belgiei."
+      }
+    },
+    {
+      "date": "1914-08-04",
+      "title": {
+        "en": "Britain Declares War on Germany",
+        "ro": "Marea Britanie declară război Germaniei"
+      },
+      "description": {
+        "en": "Following Germany's invasion of neutral Belgium, Britain declares war on Germany. This decision is influenced by the need to uphold international treaties, particularly the 1839 Treaty of London guaranteeing Belgian neutrality, and to maintain the balance of power in Europe.",
+        "ro": "După invazia germană în Belgia neutră, Marea Britanie declară război Germaniei. Decizia este influențată de nevoia de a respecta tratatele internaționale, în special Tratatul de la Londra din 1839 care garanta neutralitatea Belgiei, și de menținerea echilibrului de putere în Europa."
+      }
+    },
+    {
+      "date": "1914-08-23",
+      "title": {
+        "en": "Japan Joins the Entente",
+        "ro": "Japonia intră de partea Antantei"
+      },
+      "description": {
+        "en": "Japan enters the war on the Entente side, declaring war on Germany. Seeing an opportunity to expand its influence in Asia, Japan quickly captures German colonies in the Pacific and begins naval operations against German forces in the region.",
+        "ro": "Japonia intră în război de partea Antantei, declarând război Germaniei. Văzând o oportunitate de a-și extinde influența în Asia, Japonia cucerește rapid coloniile germane din Pacific și începe operațiuni navale împotriva forțelor germane din regiune."
+      }
+    },
+    {
+      "date": "1914-10-29",
+      "title": {
+        "en": "Ottoman Empire Joins the Central Powers",
+        "ro": "Imperiul Otoman intră în rândul Puterilor Centrale"
+      },
+      "description": {
+        "en": "The Ottoman Empire enters the war on the Central Powers side by attacking Russian ports in the Black Sea. This expands the conflict to the Middle East and opens new fronts, including Gallipoli and Mesopotamia.",
+        "ro": "Imperiul Otoman intră în război de partea Puterilor Centrale atacând porturi rusești din Marea Neagră. Conflictul se extinde astfel în Orientul Mijlociu și apar noi fronturi, inclusiv la Gallipoli și în Mesopotamia."
+      }
+    },
+    {
+      "date": "1915-05-23",
+      "title": {
+        "en": "Italy Joins the Entente",
+        "ro": "Italia intră de partea Antantei"
+      },
+      "description": {
+        "en": "Italy enters the war on the Entente side, declaring war on Austria-Hungary. Motivated by the secret Treaty of London and promises of territorial gains, Italy seeks to complete national unification.",
+        "ro": "Italia intră în război de partea Antantei, declarând război Austro-Ungariei. Motivată de Tratatul secret de la Londra și de promisiuni teritoriale, Italia urmărește completarea unificării naționale."
+      }
+    },
+    {
+      "date": "1915-10-01",
+      "title": {
+        "en": "Bulgaria Joins the Central Powers",
+        "ro": "Bulgaria intră de partea Puterilor Centrale"
+      },
+      "description": {
+        "en": "Bulgaria declares war on Serbia and joins the Central Powers. Encouraged by promises of territorial expansion and resentful after the Balkan Wars, Bulgaria seeks to recover lost lands.",
+        "ro": "Bulgaria declară război Serbiei și intră de partea Puterilor Centrale. Încurajată de promisiuni de extindere teritorială și marcată de resentimente după Războaiele Balcanice, Bulgaria urmărește recuperarea teritoriilor pierdute."
+      }
+    },
+    {
+      "date": "1916-02-21",
+      "title": {
+        "en": "Battle of Verdun Begins",
+        "ro": "începe bătălia de la Verdun"
+      },
+      "description": {
+        "en": "German forces launch a massive offensive against Verdun. The battle becomes a symbol of attrition and one of the bloodiest confrontations of the war.",
+        "ro": "Forțele germane lansează o ofensivă masivă împotriva Verdunului. Bătălia devine un simbol al războiului de uzură și una dintre cele mai sângeroase confruntări ale războiului."
+      }
+    },
+    {
+      "date": "1916-03-09",
+      "title": {
+        "en": "Portugal Joins the Entente",
+        "ro": "Portugalia intră de partea Antantei"
+      },
+      "description": {
+        "en": "Portugal enters the war on the Entente side against Germany following tensions at sea and longstanding ties with Britain.",
+        "ro": "Portugalia intră în război de partea Antantei împotriva Germaniei, pe fondul tensiunilor maritime și al legăturilor vechi cu Marea Britanie."
+      }
+    },
+    {
+      "date": "1916-07-01",
+      "title": {
+        "en": "Battle of the Somme Begins",
+        "ro": "începe bătălia de pe Somme"
+      },
+      "description": {
+        "en": "British and French forces launch a major offensive on the Somme. The battle becomes emblematic of trench warfare and its enormous human cost.",
+        "ro": "Forțele britanice și franceze lansează o mare ofensivă pe Somme. Bătălia devine reprezentativă pentru războiul de tranșee și pentru costul său uman uriaș."
+      }
+    },
+    {
+      "date": "1916-08-27",
+      "title": {
+        "en": "Romania Joins the Entente",
+        "ro": "România intră de partea Antantei"
+      },
+      "description": {
+        "en": "Romania enters the war on the Entente side, declaring war on Austria-Hungary in pursuit of uniting Romanian-populated territories.",
+        "ro": "România intră în război de partea Antantei, declarând război Austro-Ungariei cu obiectivul unirii teritoriilor locuite de români."
+      }
+    },
+    {
+      "date": "1917-04-06",
+      "title": {
+        "en": "United States Joins the Entente",
+        "ro": "Statele Unite intră de partea Antantei"
+      },
+      "description": {
+        "en": "After unrestricted submarine warfare and the Zimmermann Telegram, the United States declares war on Germany and brings major fresh resources to the Entente.",
+        "ro": "După războiul submarin total și Telegrama Zimmermann, Statele Unite declară război Germaniei și aduc resurse noi importante pentru Antanta."
+      }
+    },
+    {
+      "date": "1917-06-29",
+      "title": {
+        "en": "Greece Joins the Entente",
+        "ro": "Grecia intră de partea Antantei"
+      },
+      "description": {
+        "en": "Greece enters the war on the Entente side after a prolonged internal political crisis over the country's alignment.",
+        "ro": "Grecia intră în război de partea Antantei după o criză politică internă prelungită privind orientarea țării."
+      }
+    },
+    {
+      "date": "1917-11-07",
+      "title": {
+        "en": "Bolshevik Revolution in Russia",
+        "ro": "Revolușia bolșevică din Rusia"
+      },
+      "description": {
+        "en": "The Bolsheviks overthrow the Russian Provisional Government, setting the stage for Russia's withdrawal from the war.",
+        "ro": "Bolsevicii răstoarnă Guvernul Provizoriu rus, pregătind retragerea Rusiei din război."
+      }
+    },
+    {
+      "date": "1918-03-03",
+      "title": {
+        "en": "Russia Signs Treaty of Brest-Litovsk",
+        "ro": "Rusia semnează Tratatul de la Brest-Litovsk"
+      },
+      "description": {
+        "en": "Russia exits the war by signing the Treaty of Brest-Litovsk with Germany, allowing Germany to focus more heavily on the Western Front.",
+        "ro": "Rusia iese din război prin semnarea Tratatului de la Brest-Litovsk cu Germania, permițând Germaniei să se concentreze mai mult asupra Frontului de Vest."
+      }
+    },
+    {
+      "date": "1918-09-29",
+      "title": {
+        "en": "Bulgaria Surrenders",
+        "ro": "Bulgaria capitulează"
+      },
+      "description": {
+        "en": "Bulgaria signs an armistice with the Entente, becoming the first Central Power to leave the war.",
+        "ro": "Bulgaria semnează un armistițiu cu Antanta, devenind prima Putere Centrală care părăsește războiul."
+      }
+    },
+    {
+      "date": "1918-10-30",
+      "title": {
+        "en": "Ottoman Empire Surrenders",
+        "ro": "Imperiul Otoman capitulează"
+      },
+      "description": {
+        "en": "The Ottoman Empire signs the Armistice of Mudros, ending its participation in the war.",
+        "ro": "Imperiul Otoman semnează Armistițiul de la Mudros, încheindu-și participarea la război."
+      }
+    },
+    {
+      "date": "1918-11-03",
+      "title": {
+        "en": "Austria-Hungary Surrenders",
+        "ro": "Austro-Ungaria capitulează"
+      },
+      "description": {
+        "en": "Austria-Hungary signs the Armistice of Villa Giusti as the empire disintegrates under military and political pressure.",
+        "ro": "Austro-Ungaria semnează Armistițiul de la Villa Giusti, în timp ce imperiul se destramă sub presiune militară și politică."
+      }
+    },
+    {
+      "date": "1918-11-11",
+      "title": {
+        "en": "Armistice Signed",
+        "ro": "Se semnează armistițiul"
+      },
+      "description": {
+        "en": "The Armistice of Compiegne ends the fighting on the Western Front and marks the end of World War I.",
+        "ro": "Armistițiul de la Compiegne pune capăt luptelor de pe Frontul de Vest și marchează sfârșitul Primului Război Mondial."
+      }
+    }
+  ],
+  "overview": {
+    "title": {
+      "en": "The Great War",
+      "ro": "Primul Război Mondial"
+    },
+    "period": {
+      "en": "28 June 1914 - 11 November 1918",
+      "ro": "28 iunie 1914 - 11 noiembrie 1918"
+    },
+    "description": {
+      "en": "World War I was a global conflict centered in Europe that reshaped empires, borders, and modern warfare. It began after the assassination of Archduke Franz Ferdinand, expanded through alliance obligations and strategic rivalries, and ended with the collapse of major empires and the armistice of 11 November 1918.",
+      "ro": "Primul Război Mondial a fost un conflict global centrat în Europa, care a schimbat imperii, frontiere și modul modern de a purta războiul. A început după asasinarea arhiducelui Franz Ferdinand, s-a extins prin obligațiile de alianță și rivalitățile strategice, iar la final a dus la prăbușirea marilor imperii și la armistițiul din 11 noiembrie 1918."
+    }
+  },
+  "contact": {
+    "description": {
+      "en": "This project was made in order to obtain the 2026 programming certificate by Ungureanu Răzvan, XII A, and coordinated by Professor Uriciuc Anca Mihaela, \"Dimitrie Cantemir\" High School Iași.",
+      "ro": "Acest site a fost realizat pentru obținerea atestatului profesional în informatică 2026 de către Ungureanu Răzvan, clasa a XII-a A, sub coordonarea doamnei profesor Uriciuc Anca Mihaela, de la Liceul Teoretic \"Dimitrie Cantemir\" Iași."
+    }
+  }
+}
